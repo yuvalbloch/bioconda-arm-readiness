@@ -1,0 +1,14 @@
+{
+ "nf-core": {
+  "commit": "2a6440b1792e3979fa6014ed584396454c419440",
+  "envs": 2125,
+  "sha256": "0f88529ecbb80a75878790e767788143834bf230cd6187ae6809a8b936df8b15",
+  "url": "https://codeload.github.com/nf-core/modules/tar.gz/2a6440b1792e3979fa6014ed584396454c419440"
+ },
+ "snakemake": {
+  "commit": "762b50d5b3066709f7ce1861bd0167eadb07dfe7",
+  "envs": 485,
+  "sha256": "5023937a54638861b2490eb0a0724a4cbc5aea2918fe8622bb71fd9aafbe38ba",
+  "url": "https://codeload.github.com/snakemake/snakemake-wrappers/tar.gz/762b50d5b3066709f7ce1861bd0167eadb07dfe7"
+ }
+}

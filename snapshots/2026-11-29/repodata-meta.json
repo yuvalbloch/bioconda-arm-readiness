@@ -1,0 +1,32 @@
+{
+ "linux-64": {
+  "bytes": 37575237,
+  "last_modified": "Sun, 29 Nov 2026 05:44:17 GMT",
+  "sha256": "2b44d909023f5cf3f397d1b013b50401a6e3ddbc76d1b95b4857bd08c8307cb6",
+  "url": "https://conda.anaconda.org/bioconda/linux-64/repodata.json"
+ },
+ "linux-aarch64": {
+  "bytes": 6517181,
+  "last_modified": "Sun, 29 Nov 2026 05:44:23 GMT",
+  "sha256": "1c6d349094efc0784953eb24c87c3f2d45ca5e7a327262de1a249b9f75862969",
+  "url": "https://conda.anaconda.org/bioconda/linux-aarch64/repodata.json"
+ },
+ "noarch": {
+  "bytes": 39243377,
+  "last_modified": "Sun, 29 Nov 2026 08:44:46 GMT",
+  "sha256": "39f16772f06e06df01582ea1237802d43c61f9b5db21a7d4073ff6bd2d639b11",
+  "url": "https://conda.anaconda.org/bioconda/noarch/repodata.json"
+ },
+ "osx-64": {
+  "bytes": 29978207,
+  "last_modified": "Sun, 29 Nov 2026 05:44:38 GMT",
+  "sha256": "7864753113183df233efbc6f3b3e9aae8f5f43b1a73abdd943649fa743c87b5f",
+  "url": "https://conda.anaconda.org/bioconda/osx-64/repodata.json"
+ },
+ "osx-arm64": {
+  "bytes": 4357298,
+  "last_modified": "Sun, 29 Nov 2026 05:44:44 GMT",
+  "sha256": "16dcc0eeb1890e971c4b6db43f142092c3253371853883ac1288c469002351c2",
+  "url": "https://conda.anaconda.org/bioconda/osx-arm64/repodata.json"
+ }
+}
